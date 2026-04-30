@@ -67,6 +67,7 @@
 #define K_S_LAUNCHER_SPI_TEST          "Тест SPI"
 #define K_S_LAUNCHER_I2C_SCANNER       "I2C-сканер"
 #define K_S_LAUNCHER_GPIO_MANAGER      "GPIO-менеджер"
+#define K_S_LAUNCHER_EDGETX            "EdgeTX RC монітор"
 #define K_S_LAUNCHER_COMBO             "Combo" // wtf?
 #define K_S_LAUNCHER_CALLBACK_TEST     "CallbackTest"
 #define K_S_LAUNCHER_LILCATALOG        "ЛілКаталог"

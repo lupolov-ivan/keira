@@ -31,6 +31,7 @@
 #include "apps/wificonfig/wificonfig.h"
 #include "apps/letris/letris.h"
 #include "apps/gpiomanager/gpiomanager.h"
+#include "apps/edgetx/edgetx.h"
 #include "apps/tamagotchi/tamagotchi.h"
 #include "apps/lua/luarunner.h"
 #include "apps/mjs/mjsrunner.h"
@@ -117,6 +118,7 @@ void LauncherApp::run() {
                     ITEM::APP(K_S_LAUNCHER_WEATHER, [this]() { this->runApp<WeatherApp>(); }),
                     ITEM::APP(K_S_LAUNCHER_PASTEBIN, [this]() { this->runApp<pastebinApp>(); }),
                     ITEM::APP(K_S_LAUNCHER_GPIO_MANAGER, [this]() { this->runApp<GPIOManagerApp>(); }),
+                    ITEM::APP(K_S_LAUNCHER_EDGETX, [this]() { this->runApp<EdgeTXApp>(); }),
                 },
                 &demos_img,
                 lilka::colors::Pink
